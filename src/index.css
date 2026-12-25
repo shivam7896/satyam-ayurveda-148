@@ -1,0 +1,112 @@
+@import "tailwindcss";
+
+@theme {
+  --color-forest: #123D2D;
+  --color-olive: #234A38;
+  --color-beige: #D8CCB8;
+  --color-ivory: #F6F2E9;
+  --color-offwhite: #FAF9F5;
+  --color-sage: #A9B7A0;
+  --color-charcoal: #292A25;
+  --color-warmgrey: #85847B;
+  --color-amber-nerve: #C97D42;
+  --font-serif: "Cormorant Garamond", Georgia, "Times New Roman", serif;
+  --font-sans: "Inter", system-ui, -apple-system, sans-serif;
+}
+
+:root {
+  --color-forest: #123D2D;
+  --color-olive: #234A38;
+  --color-beige: #D8CCB8;
+  --color-ivory: #F6F2E9;
+  --color-offwhite: #FAF9F5;
+  --color-sage: #A9B7A0;
+  --color-charcoal: #292A25;
+  --color-warmgrey: #85847B;
+  --color-amber-nerve: #C97D42;
+}
+
+html {
+  background-color: #F6F2E9;
+  color: #292A25;
+  font-family: "Inter", system-ui, -apple-system, sans-serif;
+  scroll-behavior: auto;
+}
+
+body {
+  background-color: #F6F2E9;
+  color: #292A25;
+  overflow-x: hidden;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+.font-serif-editorial {
+  font-family: "Cormorant Garamond", Georgia, "Times New Roman", serif;
+  font-feature-settings: "liga" 1, "kern" 1, "onum" 0;
+}
+
+.eyebrow {
+  font-family: "Inter", system-ui, sans-serif;
+  font-size: 0.6875rem;
+  letter-spacing: 0.22em;
+  text-transform: uppercase;
+  font-weight: 400;
+}
+
+.hairline-b {
+  border-bottom: 1px solid rgba(41, 42, 37, 0.14);
+}
+
+.hairline-t {
+  border-top: 1px solid rgba(41, 42, 37, 0.14);
+}
+
+.hairline-forest-b {
+  border-bottom: 1px solid rgba(246, 242, 233, 0.16);
+}
+
+/* Smooth Lenis baseline */
+html.lenis,
+html.lenis body {
+  height: auto;
+}
+.lenis.lenis-smooth {
+  scroll-behavior: auto !important;
+}
+.lenis.lenis-smooth [data-lenis-prevent] {
+  overscroll-behavior: contain;
+}
+.lenis.lenis-stopped {
+  overflow: hidden;
+}
+
+/* Subtle paper grain overlay for editorial warmth */
+.editorial-grain {
+  background-image: radial-gradient(rgba(41, 42, 37, 0.028) 1px, transparent 0);
+  background-size: 24px 24px;
+}
+
+/* Custom scrollbar matching luxury palette */
+::-webkit-scrollbar {
+  width: 6px;
+}
+::-webkit-scrollbar-track {
+  background: #F6F2E9;
+}
+::-webkit-scrollbar-thumb {
+  background: #D8CCB8;
+  border-radius: 3px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: #85847B;
+}
+
+/* Reduced motion safety */
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
+}
